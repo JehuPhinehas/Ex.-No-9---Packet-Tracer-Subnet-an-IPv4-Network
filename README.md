@@ -106,13 +106,17 @@ ________________________________________<br>
 
 <img width="1672" height="941" alt="Cisco Packet Tracer Configuration Workspace" src="https://github.com/user-attachments/assets/d0af1075-6e71-4729-b30e-c19daa48bbfb" />
 
-<img width="1920" height="1080" alt="Screenshot (666)" src="https://github.com/user-attachments/assets/d4406690-d460-4a7f-a7cc-595b4a89f342" />
+<img width="1920" height="1080" alt="nip3" src="https://github.com/user-attachments/assets/380f9d05-21f3-4419-b984-7c0119495ca1" />
+
 
 
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
 
 
-<img width="1920" height="1080" alt="Screenshot (667)" src="https://github.com/user-attachments/assets/2023b282-138b-46a5-a406-3a815097a476" />
+<img width="1672" height="941" alt="nip 4" src="https://github.com/user-attachments/assets/168817c6-f6c9-4f8e-a3ea-497518428cf1" />
+<img width="1672" height="941" alt="Nip5" src="https://github.com/user-attachments/assets/dc0c1a99-c456-4ae3-a3a9-6a9ab100a863" />
+
+
 
 ________________________________________<br>
 # Result
