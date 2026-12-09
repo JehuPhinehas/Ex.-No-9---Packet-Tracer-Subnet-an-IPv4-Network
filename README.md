@@ -96,7 +96,7 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
-<img width="1672" height="941" alt="Cisco Packet Tracer Network Configuration Screenshot (1)" src="https://github.com/user-attachments/assets/6a93694a-46e1-41ae-85be-aad97837189a" />
+<img width="1672" height="941" alt="1" src="https://github.com/user-attachments/assets/c42948ba-3a1f-41f6-bc0b-72fdb93fb84b" />
 
 
 
@@ -113,8 +113,10 @@ ________________________________________<br>
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
 
 
-<img width="1672" height="941" alt="nip 4" src="https://github.com/user-attachments/assets/168817c6-f6c9-4f8e-a3ea-497518428cf1" />
-<img width="1672" height="941" alt="Nip5" src="https://github.com/user-attachments/assets/dc0c1a99-c456-4ae3-a3a9-6a9ab100a863" />
+<img width="1672" height="941" alt="2" src="https://github.com/user-attachments/assets/42fd5ece-6290-45ed-97a6-1da18ea8998a" />
+
+<img width="1672" height="941" alt="3" src="https://github.com/user-attachments/assets/5dca745a-3af8-4af6-9d47-d4fc1b6449bd" />
+
 
 
 
