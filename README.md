@@ -96,18 +96,18 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
-<img width="1672" height="941" alt="4" src="https://github.com/user-attachments/assets/dabd41a9-072e-412d-abf3-e539d02e14d8" />
+<img width="1672" height="941" alt="4" src="https://github.com/user-attachments/assets/2697e9d4-7963-46e5-83ba-d0df9e68d330" />
 
 
 
 
 
 •	show ip route<br>
+<img width="1672" height="941" alt="5" src="https://github.com/user-attachments/assets/87e1ea82-0a9c-46a2-9c79-e6590c8a70b1" />
 
-<img width="1672" height="941" alt="5" src="https://github.com/user-attachments/assets/8a52eb65-de6a-4540-a7ba-353e583adc0a" />
 
 
-<img width="1672" height="941" alt="6" src="https://github.com/user-attachments/assets/d35d1be0-fecb-4be0-8b41-8242ec5000c0" />
+<img width="1672" height="941" alt="6" src="https://github.com/user-attachments/assets/7551bf32-45a0-47b6-98b5-c1ca0e0a7d4f" />
 
 
 
@@ -115,10 +115,12 @@ ________________________________________<br>
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
 
 
-<img width="1672" height="941" alt="7" src="https://github.com/user-attachments/assets/f25fcfbf-5973-4785-8583-4702aec8b0d3" />
+<img width="1672" height="941" alt="7" src="https://github.com/user-attachments/assets/c3c9cfc8-cbe8-4954-8e34-47ea629937d3" />
 
 
-<img width="1672" height="941" alt="8" src="https://github.com/user-attachments/assets/327281df-01a9-4fe3-84ac-7b95cd46b72c" />
+
+<img width="1672" height="941" alt="8" src="https://github.com/user-attachments/assets/327281df-<img width="1672" height="941" alt="8" src="https://github.com/user-attachments/assets/21cdeb47-5e2b-4118-b167-c87980149450" />
+
 
 
 
