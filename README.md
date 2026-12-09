@@ -96,7 +96,7 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
-<img width="1672" height="941" alt="1" src="https://github.com/user-attachments/assets/c42948ba-3a1f-41f6-bc0b-72fdb93fb84b" />
+<img width="1672" height="941" alt="4" src="https://github.com/user-attachments/assets/dabd41a9-072e-412d-abf3-e539d02e14d8" />
 
 
 
@@ -104,18 +104,22 @@ ________________________________________<br>
 
 •	show ip route<br>
 
-<img width="1672" height="941" alt="Cisco Packet Tracer Configuration Workspace" src="https://github.com/user-attachments/assets/d0af1075-6e71-4729-b30e-c19daa48bbfb" />
+<img width="1672" height="941" alt="5" src="https://github.com/user-attachments/assets/8a52eb65-de6a-4540-a7ba-353e583adc0a" />
 
-<img width="1920" height="1080" alt="nip3" src="https://github.com/user-attachments/assets/380f9d05-21f3-4419-b984-7c0119495ca1" />
+
+<img width="1672" height="941" alt="6" src="https://github.com/user-attachments/assets/d35d1be0-fecb-4be0-8b41-8242ec5000c0" />
+
 
 
 
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
 
 
-<img width="1672" height="941" alt="2" src="https://github.com/user-attachments/assets/42fd5ece-6290-45ed-97a6-1da18ea8998a" />
+<img width="1672" height="941" alt="7" src="https://github.com/user-attachments/assets/f25fcfbf-5973-4785-8583-4702aec8b0d3" />
 
-<img width="1672" height="941" alt="3" src="https://github.com/user-attachments/assets/5dca745a-3af8-4af6-9d47-d4fc1b6449bd" />
+
+<img width="1672" height="941" alt="8" src="https://github.com/user-attachments/assets/327281df-01a9-4fe3-84ac-7b95cd46b72c" />
+
 
 
 
