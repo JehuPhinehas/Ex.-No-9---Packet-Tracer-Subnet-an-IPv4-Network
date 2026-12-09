@@ -96,19 +96,21 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
-<img width="1920" height="1080" alt="nip1" src="https://github.com/user-attachments/assets/dc7ec6c3-ab10-4e61-9b19-9bf1398a4c45" />
+<img width="1672" height="941" alt="Cisco Packet Tracer Network Configuration Screenshot (1)" src="https://github.com/user-attachments/assets/6a93694a-46e1-41ae-85be-aad97837189a" />
+
 
 
 
 
 •	show ip route<br>
 
-<img width="1920" height="1080" alt="Screenshot (665)" src="https://github.com/user-attachments/assets/939514fd-a966-4ce7-b82c-04dfa3867d27" />
+<img width="1672" height="941" alt="Cisco Packet Tracer Configuration Workspace" src="https://github.com/user-attachments/assets/d0af1075-6e71-4729-b30e-c19daa48bbfb" />
+
 <img width="1920" height="1080" alt="Screenshot (666)" src="https://github.com/user-attachments/assets/d4406690-d460-4a7f-a7cc-595b4a89f342" />
 
 
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
-<img width="1920" height="1080" alt="Screenshot (671)" src="https://github.com/user-attachments/assets/65502db0-6fd2-4d00-93c0-4bd5bf071571" />
+
 
 <img width="1920" height="1080" alt="Screenshot (667)" src="https://github.com/user-attachments/assets/2023b282-138b-46a5-a406-3a815097a476" />
 
