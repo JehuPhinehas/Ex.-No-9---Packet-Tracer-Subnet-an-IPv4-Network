@@ -96,7 +96,8 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
-<img width="1920" height="1080" alt="Screenshot (672)" src="https://github.com/user-attachments/assets/d7533537-d4fd-4e0b-816d-e7bd5e8bd3a7" />
+<img width="1920" height="1080" alt="nip1" src="https://github.com/user-attachments/assets/dc7ec6c3-ab10-4e61-9b19-9bf1398a4c45" />
+
 
 
 
